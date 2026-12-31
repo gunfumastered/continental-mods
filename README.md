@@ -4,6 +4,9 @@
 
 **Gun Fu 2.0** expands the original five executions to 19 and adds a customizable loadout. **Excommunicado 1.0** puts a bounty on your character and sends hunters after you across the city. Both mods share one in-game menu.
 
+> **F7 fix | Continental Mods menu 1.1**  
+> Already on v2.0? Close the game and replace only `mods/ContinentalMods.asi` with the copy from the updated ZIP. Kerosene is now optional.
+
 **[Download Continental Mods v2.0 (Continental-Mods-v2.0.zip)](https://github.com/gunfumastered/continental-mods/releases/download/v2.0/Continental-Mods-v2.0.zip)** · [Installation](#installation)
 
 [Gun Fu](#gun-fu-20) · [Excommunicado](#excommunicado-10) · [Controls](#controls) · [Requirements](#requirements)
@@ -58,13 +61,13 @@ Press **F7** to switch between mods or remap controls. All menus support keyboar
 
 - GTA VI for Xbox Series, build 1.0.2.1
 - ViceHook 0.3.4 or later
-- Kerosene menu 0.10.0 or later
+- Optional Kerosene menu (0.10.0 or later)
 
 ## Installation
 
 1. Close the game and back up any existing Continental Mods files.
-2. Extract Continental-Mods-v2.0.zip and copy the included `mods` folder into the game directory containing `vodka.exe`. Merge the folders if prompted.
-3. Launch the game and press **F7** to open Continental Mods.
+2. Extract Continental-Mods-v2.0.zip and copy the included `mods` folder into the game directory containing `vodka.exe`. Merge the folders and replace existing mod files when prompted.
+3. Launch the game. If you play without Kerosene, wait for "Continental Mods is ready" before opening the menu. Press **F7** to open Continental Mods.
 
 ## Uninstall
 
@@ -73,4 +76,3 @@ Close the game and remove `ContinentalMods.asi`, `GunFu.asi` and `Excommunicado.
 ---
 
 Continental Mods is an unofficial fan project. Rockstar Games and Take-Two Interactive do not sponsor or endorse it.
-
