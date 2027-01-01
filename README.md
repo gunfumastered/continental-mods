@@ -1,19 +1,30 @@
 # Continental Mods
 
-<img src="images/hero.jpg" alt="Gun Fu 2.0" width="100%">
+**Gun Fu 2.1 · Excommunicado 1.0 · Continental Mods menu 1.2**
 
-**Gun Fu 2.0** expands the original five executions to 19 and adds a customizable loadout. **Excommunicado 1.0** puts a bounty on your character and sends hunters after you across the city. Both mods share one in-game menu.
+Build a loadout from 19 executions in Gun Fu, then take on waves of bounty hunters in Excommunicado. Press **F7** to configure both mods.
 
-> **F7 fix | Continental Mods menu 1.1**  
-> Already on v2.0? Close the game and replace only `mods/ContinentalMods.asi` with the copy from the updated ZIP. Kerosene is now optional.
+**[Download Continental Mods v2.1 (Continental-Mods-v2.1.zip)](https://github.com/gunfumastered/continental-mods/releases/download/v2.1/Continental-Mods-v2.1.zip)** · [Installation](#installation)
 
-**[Download Continental Mods v2.0 (Continental-Mods-v2.0.zip)](https://github.com/gunfumastered/continental-mods/releases/download/v2.0/Continental-Mods-v2.0.zip)** · [Installation](#installation)
+[Gun Fu](#gun-fu-21) · [Excommunicado](#excommunicado-10) · [Controls](#controls) · [Requirements](#requirements)
 
-[Gun Fu](#gun-fu-20) · [Excommunicado](#excommunicado-10) · [Controls](#controls) · [Requirements](#requirements)
+## Controller update
 
-## Gun Fu 2.0
+**Upgrading from v2.0?** Execution and throw and hold now use **LT (Xbox) or L2 (PlayStation)** instead of LB or L1. You can switch back in settings.
 
-<img src="images/gunfu.jpg" alt="Gun Fu 2.0" width="100%">
+- Open **F7 → Gun Fu → Settings → Change Every Button** to remap all seven actions. Assign one to four buttons per action and choose a press, hold or double press.
+- Assign a shortcut to open the loadout. It starts unassigned. To change the menu shortcut, select **Set Custom Buttons** in the main menu settings. Menu/Options stays reserved for pause.
+- On-screen prompts reflect your Xbox or PlayStation bindings. If two actions conflict, the newest assignment wins and a warning appears. Reset individual actions or all bindings at once.
+
+### Fixes
+
+- LB/L1 no longer holsters your weapon mid-move. Holstering and the weapon wheel stay disabled until the move ends and you release the button.
+- Partial trigger pulls no longer start a move or release a held opponent.
+- Includes the earlier F7 startup fix for players without Kerosene.
+
+Controller checks passed with simulated inputs. In-game testing is still pending.
+
+## Gun Fu 2.1
 
 - **19 executions** include 15 pistol moves, three rifle or shotgun moves and one unarmed takedown.
 - **Loadouts** let you preview moves on a training dummy, equip 5–15 slots per weapon category or shuffle the full selection.
@@ -53,9 +64,13 @@ Press **F7** to switch between mods or remap controls. All menus support keyboar
 | Action | Keyboard and mouse | Xbox | PlayStation |
 |---|---|---|---|
 | Continental Mods menu | F7 | LB + View | L1 + Create |
-| Execution | G | LB + R3 | L1 + R3 |
-| Throw and hold | T | LB + L3 | L1 + L3 |
-| Shoot | Left click | RT | R2 |
+| Execution | G | LT + R3 | L2 + R3 |
+| Throw and hold | T | LT + L3 | L2 + L3 |
+| Shoot (manual) | Left click | RT | R2 |
+| Finish held opponent | G | A | Cross |
+| Go down with held opponent | T | D-pad Down | D-pad Down |
+| Release held opponent | Space | B | Circle |
+| Open loadout | See settings | Unassigned | Unassigned |
 
 ## Requirements
 
@@ -66,7 +81,7 @@ Press **F7** to switch between mods or remap controls. All menus support keyboar
 ## Installation
 
 1. Close the game and back up any existing Continental Mods files.
-2. Extract Continental-Mods-v2.0.zip and copy the included `mods` folder into the game directory containing `vodka.exe`. Merge the folders and replace existing mod files when prompted.
+2. Extract Continental-Mods-v2.1.zip and copy the included `mods` folder into the game directory containing `vodka.exe`. Merge the folders and replace existing mod files when prompted.
 3. Launch the game. If you play without Kerosene, wait for "Continental Mods is ready" before opening the menu. Press **F7** to open Continental Mods.
 
 ## Uninstall
